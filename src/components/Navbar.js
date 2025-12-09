@@ -11,7 +11,7 @@ export default function Navbar() {
     return (
         <nav className="navbar navbar-expand-lg navbar-dark bg-dark">
             <div className="container">
-                <Link className="navbar-brand" to="/">MyApp</Link>
+                <Link className="navbar-brand" to="/">React Application</Link>
 
                 <button className="navbar-toggler" data-bs-toggle="collapse" data-bs-target="#navbarNav">
                     <span className="navbar-toggler-icon"></span>
@@ -29,7 +29,7 @@ export default function Navbar() {
                                 Forms
                             </Link>
                             <ul className="dropdown-menu">
-                                <li><Link className="dropdown-item" to="/forms/form-a">Form A</Link></li>
+                                <li><Link className="dropdown-item" to="/forms/form-a">BS Simple form</Link></li>
                                 <li><Link className="dropdown-item" to="/forms/form-b">Form B</Link></li>
                             </ul>
                         </li>
